@@ -3,6 +3,9 @@
 
 ## Latest 10 Entries
 
+(2026-12-01) [Self-hosted software development factory](202612/2026-12-01-self-hosted-software-development-factory.md)
+- 作者用 Proxmox 搭家庭自托管开发工厂：每项目一 VM，Forgejo 管 issue/CI，tipoca 调度 Claude Code，VLAN 与 agent-vault 隔离，人工审查。
+
 (2026-12-01) [Letter to a junior technical writer](202612/2026-12-01-letter-to-a-junior-technical-writer.md)
 - 文章认为 AI 时代技术写作仍值得进入，但初级写作者须从文字执行者转为知识架构师，用作品、观点、人脉和持续学习争取机会，并靠人文训练与社群支持成长。
 
@@ -30,12 +33,9 @@
 (2026-11-13) [I Own 28,000 Books](202611/2026-11-13-i-own-28%2C000-books.md)
 - 拥有 28,000 本书不是荣耀，而是空间、承重、搬家、保险与关系的长期管理问题；目录化、策展取舍和接受读不完，才是把收藏变成图书馆的关键。
 
-(2026-11-13) [Goodbye Claude, Hello Pi](202611/2026-11-13-goodbye-claude%2C-hello-pi.md)
-- 作者因 Claude Code 在 IDE 集成、稳定性、功能堆叠和提示词膨胀上的长期问题，转而使用更极简、可定制的开源工具 Pi，并认为产品取舍比功能数量更重要。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (1 entries)
+- [2026-12](202612/monthly-index.md) (2 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
