@@ -1,5 +1,8 @@
 # All Summary
 
+- (2026-12-01) [Letter to a junior technical writer](202612/2026-12-01-letter-to-a-junior-technical-writer.md)
+  - Summary: 文章认为 AI 时代技术写作仍值得进入，但初级写作者须从文字执行者转为知识架构师，用作品、观点、人脉和持续学习争取机会，并靠人文训练与社群支持成长。
+
 - (2026-11-23) [我的 macOS 与 AI 环境配置偏好](202611/2026-11-23-%E6%88%91%E7%9A%84-macos-%E4%B8%8E-ai-%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E5%81%8F%E5%A5%BD.md)
   - Summary: 作者重装 macOS 后整理的精简开发与 AI 环境配置：Ghostty + Zsh、fnm 与 pnpm、Codex 和 Herdr 等 Agent 工具，外加实用小软件，主打少而核心、规避包管理心智负担。
 

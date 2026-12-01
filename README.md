@@ -3,6 +3,9 @@
 
 ## Latest 10 Entries
 
+(2026-12-01) [Letter to a junior technical writer](202612/2026-12-01-letter-to-a-junior-technical-writer.md)
+- 文章认为 AI 时代技术写作仍值得进入，但初级写作者须从文字执行者转为知识架构师，用作品、观点、人脉和持续学习争取机会，并靠人文训练与社群支持成长。
+
 (2026-11-23) [我的 macOS 与 AI 环境配置偏好](202611/2026-11-23-%E6%88%91%E7%9A%84-macos-%E4%B8%8E-ai-%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E5%81%8F%E5%A5%BD.md)
 - 作者重装 macOS 后整理的精简开发与 AI 环境配置：Ghostty + Zsh、fnm 与 pnpm、Codex 和 Herdr 等 Agent 工具，外加实用小软件，主打少而核心、规避包管理心智负担。
 
@@ -30,12 +33,9 @@
 (2026-11-13) [Goodbye Claude, Hello Pi](202611/2026-11-13-goodbye-claude%2C-hello-pi.md)
 - 作者因 Claude Code 在 IDE 集成、稳定性、功能堆叠和提示词膨胀上的长期问题，转而使用更极简、可定制的开源工具 Pi，并认为产品取舍比功能数量更重要。
 
-(2026-11-11) [Early 2000s were peak of humanity](202611/2026-11-11-early-2000s-were-peak-of-humanity.md)
-- 作者怀念 2000 年代初：技术够用却不侵入生活。真正的问题不是技术变强，而是我们让技术替代现实、优化 engagement 而非人的安宁。
-- Tags: #view
-
 ## Monthly Archive
 
+- [2026-12](202612/monthly-index.md) (1 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
