@@ -3,6 +3,9 @@
 
 ## Latest 10 Entries
 
+(2026-12-03) [C++ Needs to Catch Up, and Fast](202612/2026-12-03-c%2B%2B-needs-to-catch-up%2C-and-fast.md)
+- C++ 的问题不只是内存安全，而是缺少 Cargo 式包生态、可组合库与渐进标准机制；AI 不能补缺，C++ 正从通用语言退为底层 kernel/ABI。
+
 (2026-12-01) [Self-hosted software development factory](202612/2026-12-01-self-hosted-software-development-factory.md)
 - 作者用 Proxmox 搭家庭自托管开发工厂：每项目一 VM，Forgejo 管 issue/CI，tipoca 调度 Claude Code，VLAN 与 agent-vault 隔离，人工审查。
 
@@ -30,12 +33,9 @@
 (2026-11-13) [The AI coding trap](202611/2026-11-13-the-ai-coding-trap.md)
 - AI 只加速写代码，不加速思考；把 LLM 当极快的初级工程师，用规格、文档、模块化与 TDD 等实践做它的 tech lead，才能避开 vibe coding 的复杂度之墙。
 
-(2026-11-13) [I Own 28,000 Books](202611/2026-11-13-i-own-28%2C000-books.md)
-- 拥有 28,000 本书不是荣耀，而是空间、承重、搬家、保险与关系的长期管理问题；目录化、策展取舍和接受读不完，才是把收藏变成图书馆的关键。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (2 entries)
+- [2026-12](202612/monthly-index.md) (3 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)

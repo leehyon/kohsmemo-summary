@@ -1,5 +1,8 @@
 # All Summary
 
+- (2026-12-03) [C++ Needs to Catch Up, and Fast](202612/2026-12-03-c%2B%2B-needs-to-catch-up%2C-and-fast.md)
+  - Summary: C++ 的问题不只是内存安全，而是缺少 Cargo 式包生态、可组合库与渐进标准机制；AI 不能补缺，C++ 正从通用语言退为底层 kernel/ABI。
+
 - (2026-12-01) [Self-hosted software development factory](202612/2026-12-01-self-hosted-software-development-factory.md)
   - Summary: 作者用 Proxmox 搭家庭自托管开发工厂：每项目一 VM，Forgejo 管 issue/CI，tipoca 调度 Claude Code，VLAN 与 agent-vault 隔离，人工审查。
 
