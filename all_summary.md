@@ -1,5 +1,9 @@
 # All Summary
 
+- (2026-12-04) [当三台 Mac mini 跑起大模型之后：从部署踩坑理解 Model Infra](202612/2026-12-04-%E5%BD%93%E4%B8%89%E5%8F%B0-mac-mini-%E8%B7%91%E8%B5%B7%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B9%8B%E5%90%8E%EF%BC%9A%E4%BB%8E%E9%83%A8%E7%BD%B2%E8%B8%A9%E5%9D%91%E7%90%86%E8%A7%A3-model-infra.md)
+  - Tags: #setup
+  - Summary: 三台 Mac mini 跑本地大模型：耗时须拆成冷启动、TTFT、TPOT 分别归因；KV Cache 有容量、位置、一致性三类失效，重启只清暂态；Model Infra 是状态系统，调度突破不了长上下文并发的硬件边界。
+
 - (2026-12-03) [C++ Needs to Catch Up, and Fast](202612/2026-12-03-c%2B%2B-needs-to-catch-up%2C-and-fast.md)
   - Summary: C++ 的问题不只是内存安全，而是缺少 Cargo 式包生态、可组合库与渐进标准机制；AI 不能补缺，C++ 正从通用语言退为底层 kernel/ABI。
 

@@ -3318,5 +3318,14 @@
     "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
     "timestamp": 1796274019,
     "tags": []
+  },
+  {
+    "month": "202612",
+    "title": "当三台 Mac mini 跑起大模型之后：从部署踩坑理解 Model Infra",
+    "url": "https://luenci.com/en/posts/%E4%B8%89%E5%8F%B0-mac-mini-model-infra/",
+    "timestamp": 1796369415,
+    "tags": [
+      "setup"
+    ]
   }
 ]

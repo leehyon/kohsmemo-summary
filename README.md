@@ -3,6 +3,10 @@
 
 ## Latest 10 Entries
 
+(2026-12-04) [当三台 Mac mini 跑起大模型之后：从部署踩坑理解 Model Infra](202612/2026-12-04-%E5%BD%93%E4%B8%89%E5%8F%B0-mac-mini-%E8%B7%91%E8%B5%B7%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B9%8B%E5%90%8E%EF%BC%9A%E4%BB%8E%E9%83%A8%E7%BD%B2%E8%B8%A9%E5%9D%91%E7%90%86%E8%A7%A3-model-infra.md)
+- 三台 Mac mini 跑本地大模型：耗时须拆成冷启动、TTFT、TPOT 分别归因；KV Cache 有容量、位置、一致性三类失效，重启只清暂态；Model Infra 是状态系统，调度突破不了长上下文并发的硬件边界。
+- Tags: #setup
+
 (2026-12-03) [C++ Needs to Catch Up, and Fast](202612/2026-12-03-c%2B%2B-needs-to-catch-up%2C-and-fast.md)
 - C++ 的问题不只是内存安全，而是缺少 Cargo 式包生态、可组合库与渐进标准机制；AI 不能补缺，C++ 正从通用语言退为底层 kernel/ABI。
 
@@ -30,12 +34,9 @@
 (2026-11-13) [You’re Not a Better Engineer Because You Type Git Commands by Hand](202611/2026-11-13-you%E2%80%99re-not-a-better-engineer-because-you-type-git-commands-by-hand.md)
 - 作者主张把提交信息、PR 描述、注释、命名、Git/Issue 管理和发布检查交给 AI agents；关键不是放弃理解，而是自动化重复执行，把时间留给架构判断、审查与责任。
 
-(2026-11-13) [The AI coding trap](202611/2026-11-13-the-ai-coding-trap.md)
-- AI 只加速写代码，不加速思考；把 LLM 当极快的初级工程师，用规格、文档、模块化与 TDD 等实践做它的 tech lead，才能避开 vibe coding 的复杂度之墙。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (3 entries)
+- [2026-12](202612/monthly-index.md) (4 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
