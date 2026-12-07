@@ -3,6 +3,9 @@
 
 ## Latest 10 Entries
 
+(2026-12-07) [Using Kindle Paperwhite 1st gen (5th gen) in 2026](202612/2026-12-07-using-kindle-paperwhite-1st-gen-%285th-gen%29-in-2026.md)
+- 作者 20 美元购入二手初代 Kindle Paperwhite，记录越狱、安装 KOReader/KUAL/kterm 的过程与体验，认为只读书不必越狱，但折腾后仍值得。
+
 (2026-12-04) [当三台 Mac mini 跑起大模型之后：从部署踩坑理解 Model Infra](202612/2026-12-04-%E5%BD%93%E4%B8%89%E5%8F%B0-mac-mini-%E8%B7%91%E8%B5%B7%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B9%8B%E5%90%8E%EF%BC%9A%E4%BB%8E%E9%83%A8%E7%BD%B2%E8%B8%A9%E5%9D%91%E7%90%86%E8%A7%A3-model-infra.md)
 - 三台 Mac mini 跑本地大模型：耗时须拆成冷启动、TTFT、TPOT 分别归因；KV Cache 有容量、位置、一致性三类失效，重启只清暂态；Model Infra 是状态系统，调度突破不了长上下文并发的硬件边界。
 - Tags: #setup
@@ -31,12 +34,9 @@
 (2026-11-16) [Maker's Schedule, Manager's Schedule](202611/2026-11-16-maker%27s-schedule%2C-manager%27s-schedule.md)
 - 文章提出管理者与制造者两种日程：前者以小时排会，后者需半天以上整块时间；会议会切碎制造者时间并重创效率，双方应理解成本并用集中办公时间等机制减少打断。
 
-(2026-11-13) [You’re Not a Better Engineer Because You Type Git Commands by Hand](202611/2026-11-13-you%E2%80%99re-not-a-better-engineer-because-you-type-git-commands-by-hand.md)
-- 作者主张把提交信息、PR 描述、注释、命名、Git/Issue 管理和发布检查交给 AI agents；关键不是放弃理解，而是自动化重复执行，把时间留给架构判断、审查与责任。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (4 entries)
+- [2026-12](202612/monthly-index.md) (5 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
