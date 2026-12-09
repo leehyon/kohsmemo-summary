@@ -1,5 +1,8 @@
 # All Summary
 
+- (2026-12-09) [State of AI 2026](202612/2026-12-09-state-of-ai-2026.md)
+  - Summary: OpenRouter 2026 年 AI 用量爆炸，agent 贡献 79% tokens；开源权重占多数 tokens 但闭源仍拿约四分之三支出；单价大降、模型更替极快，基准排名与实际采用明显脱节。
+
 - (2026-12-07) [Using Kindle Paperwhite 1st gen (5th gen) in 2026](202612/2026-12-07-using-kindle-paperwhite-1st-gen-%285th-gen%29-in-2026.md)
   - Summary: 作者 20 美元购入二手初代 Kindle Paperwhite，记录越狱、安装 KOReader/KUAL/kterm 的过程与体验，认为只读书不必越狱，但折腾后仍值得。
 

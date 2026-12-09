@@ -3,6 +3,9 @@
 
 ## Latest 10 Entries
 
+(2026-12-09) [State of AI 2026](202612/2026-12-09-state-of-ai-2026.md)
+- OpenRouter 2026 年 AI 用量爆炸，agent 贡献 79% tokens；开源权重占多数 tokens 但闭源仍拿约四分之三支出；单价大降、模型更替极快，基准排名与实际采用明显脱节。
+
 (2026-12-07) [Using Kindle Paperwhite 1st gen (5th gen) in 2026](202612/2026-12-07-using-kindle-paperwhite-1st-gen-%285th-gen%29-in-2026.md)
 - 作者 20 美元购入二手初代 Kindle Paperwhite，记录越狱、安装 KOReader/KUAL/kterm 的过程与体验，认为只读书不必越狱，但折腾后仍值得。
 
@@ -31,12 +34,9 @@
 (2026-11-23) [Obituaries](202611/2026-11-23-obituaries.md)
 - 黄仁勋辞任英伟达 CEO：丑闻只是导火索，真因是他拒绝按芯片管制的要求合规；一人外骨骼式组织、供应链信任与 neocloud 兜底随之动摇，AI 被当作例外技术，美国芯片生态将长期付出代价。
 
-(2026-11-16) [Maker's Schedule, Manager's Schedule](202611/2026-11-16-maker%27s-schedule%2C-manager%27s-schedule.md)
-- 文章提出管理者与制造者两种日程：前者以小时排会，后者需半天以上整块时间；会议会切碎制造者时间并重创效率，双方应理解成本并用集中办公时间等机制减少打断。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (5 entries)
+- [2026-12](202612/monthly-index.md) (6 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
