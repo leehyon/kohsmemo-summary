@@ -3,6 +3,9 @@
 
 ## Latest 10 Entries
 
+(2026-12-10) [How to Keep 100,000 Lines of AI-Written Code from Rotting...](202612/2026-12-10-how-to-keep-100%2C000-lines-of-ai-written-code-from-rotting....md)
+- AI 写十万行代码不腐化的关键，不是更强模型或更长提示词，而是用仓库级确定性闭环防腐：精简 AGENTS.md、双层 pre-push 门禁、异步 ocr 审查、As-Built 活体 Wiki 加单测守门。
+
 (2026-12-10) [The Cryptographic Crisis in the Age of AI](202612/2026-12-10-the-cryptographic-crisis-in-the-age-of-ai.md)
 - AI 加速数学发现，叠加量子计算与后量子迁移压力，正把密码学推向系统性危机：攻击能力可能快过人类升级安全基础设施的速度。
 
@@ -31,12 +34,9 @@
 (2026-11-23) [我的 macOS 与 AI 环境配置偏好](202611/2026-11-23-%E6%88%91%E7%9A%84-macos-%E4%B8%8E-ai-%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E5%81%8F%E5%A5%BD.md)
 - 作者重装 macOS 后整理的精简开发与 AI 环境配置：Ghostty + Zsh、fnm 与 pnpm、Codex 和 Herdr 等 Agent 工具，外加实用小软件，主打少而核心、规避包管理心智负担。
 
-(2026-11-23) [Building Pi With Pi](202611/2026-11-23-building-pi-with-pi.md)
-- 文章反思用 Pi 开发 Pi 时，LLM 生成的低质 issue 与过度局部防御的代码会放大维护负担；应只提交亲历事实，优先消灭坏状态，并用 Agent 并行复现而非替代人类协作与上游修复。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (8 entries)
+- [2026-12](202612/monthly-index.md) (9 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
