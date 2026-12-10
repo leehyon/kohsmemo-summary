@@ -1,5 +1,8 @@
 # 2026-12 Monthly Index
 
+(2026-12-10) [Charlie Tyson: "The New Autodidacts"](2026-12-10-charlie-tyson-the-new-autodidacts.md)
+- 文章从作者向俄国钢琴教师学琴的经历出发，考察终身学习市场与 MasterClass 式平台：大学危机催生自学热潮，但教育被商品化、技能化与 AI 化，真正的师生关系不可替代。
+
 (2026-12-09) [State of AI 2026](2026-12-09-state-of-ai-2026.md)
 - OpenRouter 2026 年 AI 用量爆炸，agent 贡献 79% tokens；开源权重占多数 tokens 但闭源仍拿约四分之三支出；单价大降、模型更替极快，基准排名与实际采用明显脱节。
 
