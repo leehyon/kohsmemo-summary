@@ -3,6 +3,9 @@
 
 ## Latest 10 Entries
 
+(2026-12-10) [The Cryptographic Crisis in the Age of AI](202612/2026-12-10-the-cryptographic-crisis-in-the-age-of-ai.md)
+- AI 加速数学发现，叠加量子计算与后量子迁移压力，正把密码学推向系统性危机：攻击能力可能快过人类升级安全基础设施的速度。
+
 (2026-12-10) [Charlie Tyson: "The New Autodidacts"](202612/2026-12-10-charlie-tyson-the-new-autodidacts.md)
 - 文章从作者向俄国钢琴教师学琴的经历出发，考察终身学习市场与 MasterClass 式平台：大学危机催生自学热潮，但教育被商品化、技能化与 AI 化，真正的师生关系不可替代。
 
@@ -31,12 +34,9 @@
 (2026-11-23) [Building Pi With Pi](202611/2026-11-23-building-pi-with-pi.md)
 - 文章反思用 Pi 开发 Pi 时，LLM 生成的低质 issue 与过度局部防御的代码会放大维护负担；应只提交亲历事实，优先消灭坏状态，并用 Agent 并行复现而非替代人类协作与上游修复。
 
-(2026-11-23) [Building a Multi-Agent System: 3 Patterns, Explained Simply](202611/2026-11-23-building-a-multi-agent-system-3-patterns%2C-explained-simply.md)
-- 先单 agent；只在需不同工具/指令、可并行或需独立测试时拆成 Pipeline、Orchestrator 或 Blackboard，并优先做交接校验、预算与日志等护栏。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (7 entries)
+- [2026-12](202612/monthly-index.md) (8 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)

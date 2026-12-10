@@ -1,5 +1,8 @@
 # 2026-12 Monthly Index
 
+(2026-12-10) [The Cryptographic Crisis in the Age of AI](2026-12-10-the-cryptographic-crisis-in-the-age-of-ai.md)
+- AI 加速数学发现，叠加量子计算与后量子迁移压力，正把密码学推向系统性危机：攻击能力可能快过人类升级安全基础设施的速度。
+
 (2026-12-10) [Charlie Tyson: "The New Autodidacts"](2026-12-10-charlie-tyson-the-new-autodidacts.md)
 - 文章从作者向俄国钢琴教师学琴的经历出发，考察终身学习市场与 MasterClass 式平台：大学危机催生自学热潮，但教育被商品化、技能化与 AI 化，真正的师生关系不可替代。
 
