@@ -3,6 +3,9 @@
 
 ## Latest 10 Entries
 
+(2026-12-11) [10th Person](202612/2026-12-11-10th-person.md)
+- 别把共识当正确。做团队里的“第十人”：质疑默认、推演失败、逼人说明理由，用纪律性怀疑避免群体思维和技术债。
+
 (2026-12-11) [Zig, C, Rust and Go: Which One for Which Job](202612/2026-12-11-zig%2C-c%2C-rust-and-go-which-one-for-which-job.md)
 - 作者按项目语言、目标编译器、安全边界与维护周期选型：C 贴旧生态，Rust 防内存安全漏洞，Go 做服务与 CLI，Zig 做小工具和底层控制；四者可混合使用。
 
@@ -31,12 +34,9 @@
 - 三台 Mac mini 跑本地大模型：耗时须拆成冷启动、TTFT、TPOT 分别归因；KV Cache 有容量、位置、一致性三类失效，重启只清暂态；Model Infra 是状态系统，调度突破不了长上下文并发的硬件边界。
 - Tags: #setup
 
-(2026-12-03) [C++ Needs to Catch Up, and Fast](202612/2026-12-03-c%2B%2B-needs-to-catch-up%2C-and-fast.md)
-- C++ 的问题不只是内存安全，而是缺少 Cargo 式包生态、可组合库与渐进标准机制；AI 不能补缺，C++ 正从通用语言退为底层 kernel/ABI。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (12 entries)
+- [2026-12](202612/monthly-index.md) (13 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
