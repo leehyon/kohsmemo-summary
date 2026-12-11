@@ -3,6 +3,9 @@
 
 ## Latest 10 Entries
 
+(2026-12-11) [Visualizing code helps a lot](202612/2026-12-11-visualizing-code-helps-a-lot.md)
+- 作者厌倦 LLM 的代码文本堆砌，介绍 Atlas，用容器与关系可视化代码架构，并可下钻组件、围绕关系提问和审查提交；虽有深度限制，但比文本倾倒更易理解仓库。
+
 (2026-12-11) [10th Person](202612/2026-12-11-10th-person.md)
 - 别把共识当正确。做团队里的“第十人”：质疑默认、推演失败、逼人说明理由，用纪律性怀疑避免群体思维和技术债。
 
@@ -30,13 +33,9 @@
 (2026-12-07) [Using Kindle Paperwhite 1st gen (5th gen) in 2026](202612/2026-12-07-using-kindle-paperwhite-1st-gen-%285th-gen%29-in-2026.md)
 - 作者 20 美元购入二手初代 Kindle Paperwhite，记录越狱、安装 KOReader/KUAL/kterm 的过程与体验，认为只读书不必越狱，但折腾后仍值得。
 
-(2026-12-04) [当三台 Mac mini 跑起大模型之后：从部署踩坑理解 Model Infra](202612/2026-12-04-%E5%BD%93%E4%B8%89%E5%8F%B0-mac-mini-%E8%B7%91%E8%B5%B7%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B9%8B%E5%90%8E%EF%BC%9A%E4%BB%8E%E9%83%A8%E7%BD%B2%E8%B8%A9%E5%9D%91%E7%90%86%E8%A7%A3-model-infra.md)
-- 三台 Mac mini 跑本地大模型：耗时须拆成冷启动、TTFT、TPOT 分别归因；KV Cache 有容量、位置、一致性三类失效，重启只清暂态；Model Infra 是状态系统，调度突破不了长上下文并发的硬件边界。
-- Tags: #setup
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (13 entries)
+- [2026-12](202612/monthly-index.md) (14 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
