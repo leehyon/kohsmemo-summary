@@ -3,6 +3,9 @@
 
 ## Latest 10 Entries
 
+(2026-12-11) [Cryptography rumors are getting more specific](202612/2026-12-11-cryptography-rumors-are-getting-more-specific.md)
+- 传闻称新算法将 N 位 ECC 安全强度从 N/2 位降至 N/3 位，RSA 不变；256 位 ECC 或仅约 85 位安全，但仍非轻易可破，P-384 可回到约 128 位。
+
 (2026-12-10) [过去几个月，我在学习与开发中使用 AI Agent 的一点体会](202612/2026-12-10-%E8%BF%87%E5%8E%BB%E5%87%A0%E4%B8%AA%E6%9C%88%EF%BC%8C%E6%88%91%E5%9C%A8%E5%AD%A6%E4%B9%A0%E4%B8%8E%E5%BC%80%E5%8F%91%E4%B8%AD%E4%BD%BF%E7%94%A8-ai-agent-%E7%9A%84%E4%B8%80%E7%82%B9%E4%BD%93%E4%BC%9A.md)
 - 作者认为 AI Agent 应作为外脑：学习上用其拓展知识广度，开发中用早期抽象、视觉巡检与多层测试追求“更好”，人始终负责方向、边界与验收。
 
@@ -31,12 +34,9 @@
 (2026-12-01) [Self-hosted software development factory](202612/2026-12-01-self-hosted-software-development-factory.md)
 - 作者用 Proxmox 搭家庭自托管开发工厂：每项目一 VM，Forgejo 管 issue/CI，tipoca 调度 Claude Code，VLAN 与 agent-vault 隔离，人工审查。
 
-(2026-12-01) [Letter to a junior technical writer](202612/2026-12-01-letter-to-a-junior-technical-writer.md)
-- 文章认为 AI 时代技术写作仍值得进入，但初级写作者须从文字执行者转为知识架构师，用作品、观点、人脉和持续学习争取机会，并靠人文训练与社群支持成长。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (10 entries)
+- [2026-12](202612/monthly-index.md) (11 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
