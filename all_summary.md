@@ -1,5 +1,8 @@
 # All Summary
 
+- (2026-12-11) [Zig, C, Rust and Go: Which One for Which Job](202612/2026-12-11-zig%2C-c%2C-rust-and-go-which-one-for-which-job.md)
+  - Summary: 作者按项目语言、目标编译器、安全边界与维护周期选型：C 贴旧生态，Rust 防内存安全漏洞，Go 做服务与 CLI，Zig 做小工具和底层控制；四者可混合使用。
+
 - (2026-12-11) [Cryptography rumors are getting more specific](202612/2026-12-11-cryptography-rumors-are-getting-more-specific.md)
   - Summary: 传闻称新算法将 N 位 ECC 安全强度从 N/2 位降至 N/3 位，RSA 不变；256 位 ECC 或仅约 85 位安全，但仍非轻易可破，P-384 可回到约 128 位。
 
