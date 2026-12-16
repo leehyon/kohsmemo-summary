@@ -3,6 +3,9 @@
 
 ## Latest 10 Entries
 
+(2026-12-16) [Principles of Loop Engineering](202612/2026-12-16-principles-of-loop-engineering.md)
+- 九个原则：给循环清晰可测目标、限制在途 PR、避免循环依赖、闭合反馈、单一目的、代码库即 harness、支持减法、缩短反馈、指令隔离与停止开关。
+
 (2026-12-11) [工程师要解决的一批新问题](202612/2026-12-11-%E5%B7%A5%E7%A8%8B%E5%B8%88%E8%A6%81%E8%A7%A3%E5%86%B3%E7%9A%84%E4%B8%80%E6%89%B9%E6%96%B0%E9%97%AE%E9%A2%98.md)
 - 文章指出，多 agent 系统暴露基础设施、身份授权、安全隔离、监控叫停四类新问题；软件工程师若能解决，将决定 AI 能否释放真正潜力。
 
@@ -30,12 +33,9 @@
 (2026-12-10) [Charlie Tyson: "The New Autodidacts"](202612/2026-12-10-charlie-tyson-the-new-autodidacts.md)
 - 文章从作者向俄国钢琴教师学琴的经历出发，考察终身学习市场与 MasterClass 式平台：大学危机催生自学热潮，但教育被商品化、技能化与 AI 化，真正的师生关系不可替代。
 
-(2026-12-09) [State of AI 2026](202612/2026-12-09-state-of-ai-2026.md)
-- OpenRouter 2026 年 AI 用量爆炸，agent 贡献 79% tokens；开源权重占多数 tokens 但闭源仍拿约四分之三支出；单价大降、模型更替极快，基准排名与实际采用明显脱节。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (15 entries)
+- [2026-12](202612/monthly-index.md) (16 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
