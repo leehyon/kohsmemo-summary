@@ -1,5 +1,8 @@
 # All Summary
 
+- (2026-12-18) [Space Data Centers Don't Work](202612/2026-12-18-space-data-centers-don%27t-work.md)
+  - Summary: 轨道数据中心受制于真空辐射散热、发射质量与成本，模块化星座也难解；再叠加量子计算和量子 AI，等于把三层未解工程问题与未验证技术一起融资。
+
 - (2026-12-18) [3 million open-weight models, and what’s inside one](202612/2026-12-18-3-million-open-weight-models%2C-and-what%E2%80%99s-inside-one.md)
   - Summary: 开放权重模型已超 300 万，社区衍生远多于原版。文章拆解 GLM 5.3 权重文件与推理流程，并解释量化、微调和 MoE 如何催生庞大生态。
 

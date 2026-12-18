@@ -3,6 +3,9 @@
 
 ## Latest 10 Entries
 
+(2026-12-18) [Space Data Centers Don't Work](202612/2026-12-18-space-data-centers-don%27t-work.md)
+- 轨道数据中心受制于真空辐射散热、发射质量与成本，模块化星座也难解；再叠加量子计算和量子 AI，等于把三层未解工程问题与未验证技术一起融资。
+
 (2026-12-18) [3 million open-weight models, and what’s inside one](202612/2026-12-18-3-million-open-weight-models%2C-and-what%E2%80%99s-inside-one.md)
 - 开放权重模型已超 300 万，社区衍生远多于原版。文章拆解 GLM 5.3 权重文件与推理流程，并解释量化、微调和 MoE 如何催生庞大生态。
 
@@ -30,12 +33,9 @@
 (2026-12-10) [How to Keep 100,000 Lines of AI-Written Code from Rotting...](202612/2026-12-10-how-to-keep-100%2C000-lines-of-ai-written-code-from-rotting....md)
 - AI 写十万行代码不腐化的关键，不是更强模型或更长提示词，而是用仓库级确定性闭环防腐：精简 AGENTS.md、双层 pre-push 门禁、异步 ocr 审查、As-Built 活体 Wiki 加单测守门。
 
-(2026-12-10) [The Cryptographic Crisis in the Age of AI](202612/2026-12-10-the-cryptographic-crisis-in-the-age-of-ai.md)
-- AI 加速数学发现，叠加量子计算与后量子迁移压力，正把密码学推向系统性危机：攻击能力可能快过人类升级安全基础设施的速度。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (17 entries)
+- [2026-12](202612/monthly-index.md) (18 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
