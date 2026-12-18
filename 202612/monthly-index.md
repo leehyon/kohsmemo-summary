@@ -1,5 +1,8 @@
 # 2026-12 Monthly Index
 
+(2026-12-18) [3 million open-weight models, and what’s inside one](2026-12-18-3-million-open-weight-models%2C-and-what%E2%80%99s-inside-one.md)
+- 开放权重模型已超 300 万，社区衍生远多于原版。文章拆解 GLM 5.3 权重文件与推理流程，并解释量化、微调和 MoE 如何催生庞大生态。
+
 (2026-12-16) [Principles of Loop Engineering](2026-12-16-principles-of-loop-engineering.md)
 - 九个原则：给循环清晰可测目标、限制在途 PR、避免循环依赖、闭合反馈、单一目的、代码库即 harness、支持减法、缩短反馈、指令隔离与停止开关。
 

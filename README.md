@@ -3,6 +3,9 @@
 
 ## Latest 10 Entries
 
+(2026-12-18) [3 million open-weight models, and what’s inside one](202612/2026-12-18-3-million-open-weight-models%2C-and-what%E2%80%99s-inside-one.md)
+- 开放权重模型已超 300 万，社区衍生远多于原版。文章拆解 GLM 5.3 权重文件与推理流程，并解释量化、微调和 MoE 如何催生庞大生态。
+
 (2026-12-16) [Principles of Loop Engineering](202612/2026-12-16-principles-of-loop-engineering.md)
 - 九个原则：给循环清晰可测目标、限制在途 PR、避免循环依赖、闭合反馈、单一目的、代码库即 harness、支持减法、缩短反馈、指令隔离与停止开关。
 
@@ -30,12 +33,9 @@
 (2026-12-10) [The Cryptographic Crisis in the Age of AI](202612/2026-12-10-the-cryptographic-crisis-in-the-age-of-ai.md)
 - AI 加速数学发现，叠加量子计算与后量子迁移压力，正把密码学推向系统性危机：攻击能力可能快过人类升级安全基础设施的速度。
 
-(2026-12-10) [Charlie Tyson: "The New Autodidacts"](202612/2026-12-10-charlie-tyson-the-new-autodidacts.md)
-- 文章从作者向俄国钢琴教师学琴的经历出发，考察终身学习市场与 MasterClass 式平台：大学危机催生自学热潮，但教育被商品化、技能化与 AI 化，真正的师生关系不可替代。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (16 entries)
+- [2026-12](202612/monthly-index.md) (17 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
