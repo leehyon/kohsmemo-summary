@@ -3,6 +3,9 @@
 
 ## Latest 10 Entries
 
+(2026-12-18) [A Language For Nobody](202612/2026-12-18-a-language-for-nobody.md)
+- 编程语言正从「人写给人用」转向「agent 为 agent 构建」：Rust 成新宠又因编译慢被大量 slopfork，Blood 等新语言由 agent 生成，人类的社区与维护承诺成为最大变量。
+
 (2026-12-18) [Space Data Centers Don't Work](202612/2026-12-18-space-data-centers-don%27t-work.md)
 - 轨道数据中心受制于真空辐射散热、发射质量与成本，模块化星座也难解；再叠加量子计算和量子 AI，等于把三层未解工程问题与未验证技术一起融资。
 
@@ -30,12 +33,9 @@
 (2026-12-10) [过去几个月，我在学习与开发中使用 AI Agent 的一点体会](202612/2026-12-10-%E8%BF%87%E5%8E%BB%E5%87%A0%E4%B8%AA%E6%9C%88%EF%BC%8C%E6%88%91%E5%9C%A8%E5%AD%A6%E4%B9%A0%E4%B8%8E%E5%BC%80%E5%8F%91%E4%B8%AD%E4%BD%BF%E7%94%A8-ai-agent-%E7%9A%84%E4%B8%80%E7%82%B9%E4%BD%93%E4%BC%9A.md)
 - 作者认为 AI Agent 应作为外脑：学习上用其拓展知识广度，开发中用早期抽象、视觉巡检与多层测试追求“更好”，人始终负责方向、边界与验收。
 
-(2026-12-10) [How to Keep 100,000 Lines of AI-Written Code from Rotting...](202612/2026-12-10-how-to-keep-100%2C000-lines-of-ai-written-code-from-rotting....md)
-- AI 写十万行代码不腐化的关键，不是更强模型或更长提示词，而是用仓库级确定性闭环防腐：精简 AGENTS.md、双层 pre-push 门禁、异步 ocr 审查、As-Built 活体 Wiki 加单测守门。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (18 entries)
+- [2026-12](202612/monthly-index.md) (19 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)

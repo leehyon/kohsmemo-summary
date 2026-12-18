@@ -1,5 +1,8 @@
 # All Summary
 
+- (2026-12-18) [A Language For Nobody](202612/2026-12-18-a-language-for-nobody.md)
+  - Summary: 编程语言正从「人写给人用」转向「agent 为 agent 构建」：Rust 成新宠又因编译慢被大量 slopfork，Blood 等新语言由 agent 生成，人类的社区与维护承诺成为最大变量。
+
 - (2026-12-18) [Space Data Centers Don't Work](202612/2026-12-18-space-data-centers-don%27t-work.md)
   - Summary: 轨道数据中心受制于真空辐射散热、发射质量与成本，模块化星座也难解；再叠加量子计算和量子 AI，等于把三层未解工程问题与未验证技术一起融资。
 
