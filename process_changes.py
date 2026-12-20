@@ -76,6 +76,7 @@ MIN_CONTENT_LENGTH: int = 200  # Minimum content length to consider valid
 # articles are almost always > 1000 chars.
 SOFT_FAIL_CONTENT_LENGTH: int = 1000
 MAX_RETRIES: int = 3  # Maximum retry attempts for fetching content
+LATEST_LIMIT = 20
 NO_SUMMARY_TAG: str = "#nosummary"
 TOMBSTONE_TAG: str = "tombstone"  # marker tag (without '#') that triggers summary deletion
 HTTP_CONNECT_TIMEOUT_SECONDS: int = 10
@@ -132,6 +133,7 @@ if not SUMMARY_ROOT.exists():
 
 DATA_PATH = SUMMARY_ROOT / "data.json"
 SUMMARY_README_PATH = SUMMARY_ROOT / "README.md"
+LATEST_PATH = SUMMARY_ROOT / "latest.json"
 TLDR_CACHE_PATH = SUMMARY_ROOT / ".tldr_cache.json"
 
 COLLECTION_ROOT = Path(MEMO_REPO_NAME)
@@ -1143,8 +1145,45 @@ def build_monthly_index_markdown(
     return "\n".join(lines).strip() + "\n"
 
 
-def build_summary_readme_md(
+def build_latest_json(
+    latest_entries: List[SummarizedBookmark],
+    tldr_lookup: Dict[Tuple[str, str, int], str],
+) -> str:
+    entries = [
+        {
+            "title": bookmark.title,
+            "url": bookmark.url,
+            "date": datetime.fromtimestamp(bookmark.timestamp, tz=timezone.utc).date().isoformat(),
+            "tldr": tldr_lookup.get(bookmark_identity(bookmark), ""),
+            "summary": get_summary_file_path(
+                title=bookmark.title,
+                timestamp=bookmark.timestamp,
+                month=bookmark.month,
+                in_readme_md=True,
+            ).as_posix(),
+            "tags": bookmark.tags,
+        }
+        for bookmark in latest_entries
+    ]
+    return json.dumps(entries, indent=2, ensure_ascii=False) + "\n"
+
+
+def write_latest_views(
     summarized_bookmarks: List[SummarizedBookmark],
+    grouped_bookmarks: Dict[str, List[SummarizedBookmark]],
+    tldr_lookup: Dict[Tuple[str, str, int], str],
+    dry_run: bool = False,
+) -> None:
+    latest_entries = sorted(
+        summarized_bookmarks, key=lambda b: b.timestamp, reverse=True
+    )[:LATEST_LIMIT]
+    readme = build_summary_readme_md(latest_entries, grouped_bookmarks, tldr_lookup)
+    write_text_file(SUMMARY_README_PATH, readme, dry_run=dry_run)
+    write_text_file(LATEST_PATH, build_latest_json(latest_entries, tldr_lookup), dry_run=dry_run)
+
+
+def build_summary_readme_md(
+    latest_entries: List[SummarizedBookmark],
     grouped_bookmarks: Dict[str, List[SummarizedBookmark]],
     tldr_lookup: Dict[Tuple[str, str, int], str],
 ) -> str:
@@ -1152,11 +1191,16 @@ def build_summary_readme_md(
 自动读取 [kohsmemo](https://github.com/leehyon/kohsmemo) 仓库中的书签数据，通过 Jina Reader 获取网页文本内容，再借助大模型生成内容总结。
 """
 
-    lines: List[str] = [initial_prefix.rstrip(), "", "## Latest 10 Entries", ""]
+    lines: List[str] = [
+        initial_prefix.rstrip(),
+        "",
+        f"## Latest {LATEST_LIMIT} Entries",
+        "",
+        "机器可读版本见 [latest.json](latest.json)：按收录时间倒序，日期为 UTC，"
+        "`url` 是原文地址，`summary` 是仓库内摘要路径。`tldr` 为空表示该条没有简短摘要。",
+        "",
+    ]
 
-    latest_entries = sorted(
-        summarized_bookmarks, key=lambda b: b.timestamp, reverse=True
-    )[:10]
     if latest_entries:
         for bookmark in latest_entries:
             link = get_summary_file_path(
@@ -1615,7 +1659,7 @@ def process_changes(backfill: bool = False, dry_run: bool = False) -> None:
         else:
             logging.info("No new bookmarks to process.")
 
-    # --- Rebuild derived files (data.json, indexes, READMEs) ---
+    # --- Rebuild derived files (data.json, indexes, README, latest.json) ---
     # `dry_run=True` makes all writers log "would write" without touching disk.
     save_summarized_bookmarks(summarized_bookmarks, dry_run=dry_run)
 
@@ -1630,12 +1674,12 @@ def process_changes(backfill: bool = False, dry_run: bool = False) -> None:
 
     write_monthly_indexes(grouped, tldr_lookup, dry_run=dry_run)
 
-    readme_content = build_summary_readme_md(
+    write_latest_views(
         summarized_bookmarks,
         grouped,
         tldr_lookup,
+        dry_run=dry_run,
     )
-    write_text_file(SUMMARY_README_PATH, readme_content, dry_run=dry_run)
 
     all_summary_content = build_all_summary_md(
         summarized_bookmarks,
@@ -1653,7 +1697,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--backfill",
         action="store_true",
-        help="Rebuild README and monthly indexes without ingesting new bookmarks.",
+        help="Rebuild README, latest.json, and indexes without ingesting new bookmarks.",
     )
     parser.add_argument(
         "--dry-run",
