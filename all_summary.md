@@ -1,5 +1,8 @@
 # All Summary
 
+- (2026-12-21) [Top 10 Prompts to Try with GPT-6.3 Astra](202612/2026-12-21-top-10-prompts-to-try-with-gpt-6.3-astra.md)
+  - Summary: 文章给出 10 个 GPT-6.3 Astra 提示词模板，强调指明输入、限定改动范围、规定验证方式；前 4 个做音视频只读分析，后 6 个在 Codex 沙箱中做代码任务。
+
 - (2026-12-18) [A Language For Nobody](202612/2026-12-18-a-language-for-nobody.md)
   - Summary: 编程语言正从「人写给人用」转向「agent 为 agent 构建」：Rust 成新宠又因编译慢被大量 slopfork，Blood 等新语言由 agent 生成，人类的社区与维护承诺成为最大变量。
 

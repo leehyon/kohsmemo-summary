@@ -5,6 +5,9 @@
 
 机器可读版本见 [latest.json](latest.json)：按收录时间倒序，日期为 UTC，`url` 是原文地址，`summary` 是仓库内摘要路径。`tldr` 为空表示该条没有简短摘要。
 
+(2026-12-21) [Top 10 Prompts to Try with GPT-6.3 Astra](202612/2026-12-21-top-10-prompts-to-try-with-gpt-6.3-astra.md)
+- 文章给出 10 个 GPT-6.3 Astra 提示词模板，强调指明输入、限定改动范围、规定验证方式；前 4 个做音视频只读分析，后 6 个在 Codex 沙箱中做代码任务。
+
 (2026-12-18) [A Language For Nobody](202612/2026-12-18-a-language-for-nobody.md)
 - 编程语言正从「人写给人用」转向「agent 为 agent 构建」：Rust 成新宠又因编译慢被大量 slopfork，Blood 等新语言由 agent 生成，人类的社区与维护承诺成为最大变量。
 
@@ -63,12 +66,9 @@
 (2026-12-01) [Letter to a junior technical writer](202612/2026-12-01-letter-to-a-junior-technical-writer.md)
 - 文章认为 AI 时代技术写作仍值得进入，但初级写作者须从文字执行者转为知识架构师，用作品、观点、人脉和持续学习争取机会，并靠人文训练与社群支持成长。
 
-(2026-11-23) [我的 macOS 与 AI 环境配置偏好](202611/2026-11-23-%E6%88%91%E7%9A%84-macos-%E4%B8%8E-ai-%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E5%81%8F%E5%A5%BD.md)
-- 作者重装 macOS 后整理的精简开发与 AI 环境配置：Ghostty + Zsh、fnm 与 pnpm、Codex 和 Herdr 等 Agent 工具，外加实用小软件，主打少而核心、规避包管理心智负担。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (19 entries)
+- [2026-12](202612/monthly-index.md) (20 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
