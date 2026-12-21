@@ -5,6 +5,9 @@
 
 机器可读版本见 [latest.json](latest.json)：按收录时间倒序，日期为 UTC，`url` 是原文地址，`summary` 是仓库内摘要路径。`tldr` 为空表示该条没有简短摘要。
 
+(2026-12-21) [全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕](202612/2026-12-21-%E5%85%A8%E7%90%83%E6%9C%80%E5%A4%A7%E5%BD%B1%E5%AD%90%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%80%92%E4%B8%8B%E4%BA%86%EF%BC%8C%E4%BA%92%E8%81%94%E7%BD%91%E3%80%8C%E5%A4%A7%E6%B5%B7%E8%B4%BC%E6%97%B6%E4%BB%A3%E3%80%8D%E6%AD%A3%E5%9C%A8%E8%90%BD%E5%B9%95.md)
+- 安娜档案馆因音乐版权诉讼与服务器失控宣告终结。它曾让读秀等珍贵馆藏流通，也喂饱了 AI 大模型。作者认为，靠历史契机形成的互联网「大海贼时代」正在落幕，但保存与开放知识不该永远由「海盗」继承。
+
 (2026-12-21) [Top 10 Prompts to Try with GPT-6.3 Astra](202612/2026-12-21-top-10-prompts-to-try-with-gpt-6.3-astra.md)
 - 文章给出 10 个 GPT-6.3 Astra 提示词模板，强调指明输入、限定改动范围、规定验证方式；前 4 个做音视频只读分析，后 6 个在 Codex 沙箱中做代码任务。
 
@@ -63,12 +66,9 @@
 (2026-12-01) [Self-hosted software development factory](202612/2026-12-01-self-hosted-software-development-factory.md)
 - 作者用 Proxmox 搭家庭自托管开发工厂：每项目一 VM，Forgejo 管 issue/CI，tipoca 调度 Claude Code，VLAN 与 agent-vault 隔离，人工审查。
 
-(2026-12-01) [Letter to a junior technical writer](202612/2026-12-01-letter-to-a-junior-technical-writer.md)
-- 文章认为 AI 时代技术写作仍值得进入，但初级写作者须从文字执行者转为知识架构师，用作品、观点、人脉和持续学习争取机会，并靠人文训练与社群支持成长。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (20 entries)
+- [2026-12](202612/monthly-index.md) (21 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
