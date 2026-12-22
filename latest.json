@@ -1,5 +1,13 @@
 [
   {
+    "title": "为什么 AI 看得懂照片，却认不准一张户型图？",
+    "url": "https://www.tortorse.com/archives/how-ai-sees-a-floor-plan/",
+    "date": "2026-12-22",
+    "tldr": "AI 能看懂照片靠的是切块后的视觉 Token，但户型图缺少冗余，缩图与精确几何提取才是弱项；更关键的是这个窄市场商业上不划算。别被同一个上传框骗了。",
+    "summary": "202612/2026-12-22-%E4%B8%BA%E4%BB%80%E4%B9%88-ai-%E7%9C%8B%E5%BE%97%E6%87%82%E7%85%A7%E7%89%87%EF%BC%8C%E5%8D%B4%E8%AE%A4%E4%B8%8D%E5%87%86%E4%B8%80%E5%BC%A0%E6%88%B7%E5%9E%8B%E5%9B%BE%EF%BC%9F.md",
+    "tags": []
+  },
+  {
     "title": "全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕",
     "url": "https://www.ifanr.com/1702827",
     "date": "2026-12-21",
@@ -151,14 +159,6 @@
     "date": "2026-12-03",
     "tldr": "C++ 的问题不只是内存安全，而是缺少 Cargo 式包生态、可组合库与渐进标准机制；AI 不能补缺，C++ 正从通用语言退为底层 kernel/ABI。",
     "summary": "202612/2026-12-03-c%2B%2B-needs-to-catch-up%2C-and-fast.md",
-    "tags": []
-  },
-  {
-    "title": "Self-hosted software development factory",
-    "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-    "date": "2026-12-01",
-    "tldr": "作者用 Proxmox 搭家庭自托管开发工厂：每项目一 VM，Forgejo 管 issue/CI，tipoca 调度 Claude Code，VLAN 与 agent-vault 隔离，人工审查。",
-    "summary": "202612/2026-12-01-self-hosted-software-development-factory.md",
     "tags": []
   }
 ]
