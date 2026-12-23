@@ -5,6 +5,9 @@
 
 机器可读版本见 [latest.json](latest.json)：按收录时间倒序，日期为 UTC，`url` 是原文地址，`summary` 是仓库内摘要路径。`tldr` 为空表示该条没有简短摘要。
 
+(2026-12-23) [NPU 编译器为什么偏爱 NHWC 布局](202612/2026-12-23-npu-%E7%BC%96%E8%AF%91%E5%99%A8%E4%B8%BA%E4%BB%80%E4%B9%88%E5%81%8F%E7%88%B1-nhwc-%E5%B8%83%E5%B1%80.md)
+- NPU 编译器偏爱 NHWC，是因为物理内存一维线性：通道连续可喂饱矩阵内积与 SRAM 突发带宽，并让空间分块、切片和原地拼接近零拷贝；布局需按图传播与最小割权衡，并非一律适用。
+
 (2026-12-22) [为什么 AI 看得懂照片，却认不准一张户型图？](202612/2026-12-22-%E4%B8%BA%E4%BB%80%E4%B9%88-ai-%E7%9C%8B%E5%BE%97%E6%87%82%E7%85%A7%E7%89%87%EF%BC%8C%E5%8D%B4%E8%AE%A4%E4%B8%8D%E5%87%86%E4%B8%80%E5%BC%A0%E6%88%B7%E5%9E%8B%E5%9B%BE%EF%BC%9F.md)
 - AI 能看懂照片靠的是切块后的视觉 Token，但户型图缺少冗余，缩图与精确几何提取才是弱项；更关键的是这个窄市场商业上不划算。别被同一个上传框骗了。
 
@@ -63,12 +66,9 @@
 - 三台 Mac mini 跑本地大模型：耗时须拆成冷启动、TTFT、TPOT 分别归因；KV Cache 有容量、位置、一致性三类失效，重启只清暂态；Model Infra 是状态系统，调度突破不了长上下文并发的硬件边界。
 - Tags: #setup
 
-(2026-12-03) [C++ Needs to Catch Up, and Fast](202612/2026-12-03-c%2B%2B-needs-to-catch-up%2C-and-fast.md)
-- C++ 的问题不只是内存安全，而是缺少 Cargo 式包生态、可组合库与渐进标准机制；AI 不能补缺，C++ 正从通用语言退为底层 kernel/ABI。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (22 entries)
+- [2026-12](202612/monthly-index.md) (23 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)

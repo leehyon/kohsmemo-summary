@@ -3453,5 +3453,12 @@
     "url": "https://www.tortorse.com/archives/how-ai-sees-a-floor-plan/",
     "timestamp": 1797917331,
     "tags": []
+  },
+  {
+    "month": "202612",
+    "title": "NPU 编译器为什么偏爱 NHWC 布局",
+    "url": "https://forcheetah.github.io/2026/12/22/aicompile09/",
+    "timestamp": 1797990577,
+    "tags": []
   }
 ]
