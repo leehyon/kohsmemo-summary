@@ -5,6 +5,9 @@
 
 机器可读版本见 [latest.json](latest.json)：按收录时间倒序，日期为 UTC，`url` 是原文地址，`summary` 是仓库内摘要路径。`tldr` 为空表示该条没有简短摘要。
 
+(2026-12-23) [语言与存在](202612/2026-12-23-%E8%AF%AD%E8%A8%80%E4%B8%8E%E5%AD%98%E5%9C%A8.md)
+- 语言的意义不止于词典定义，而源于身体经验与生活索引；母语鲜活、外语灰白取决于习得路径。词要真正属于你，须让它与生活再次相遇。
+
 (2026-12-23) [NPU 编译器为什么偏爱 NHWC 布局](202612/2026-12-23-npu-%E7%BC%96%E8%AF%91%E5%99%A8%E4%B8%BA%E4%BB%80%E4%B9%88%E5%81%8F%E7%88%B1-nhwc-%E5%B8%83%E5%B1%80.md)
 - NPU 编译器偏爱 NHWC，是因为物理内存一维线性：通道连续可喂饱矩阵内积与 SRAM 突发带宽，并让空间分块、切片和原地拼接近零拷贝；布局需按图传播与最小割权衡，并非一律适用。
 
@@ -62,13 +65,9 @@
 (2026-12-07) [Using Kindle Paperwhite 1st gen (5th gen) in 2026](202612/2026-12-07-using-kindle-paperwhite-1st-gen-%285th-gen%29-in-2026.md)
 - 作者 20 美元购入二手初代 Kindle Paperwhite，记录越狱、安装 KOReader/KUAL/kterm 的过程与体验，认为只读书不必越狱，但折腾后仍值得。
 
-(2026-12-04) [当三台 Mac mini 跑起大模型之后：从部署踩坑理解 Model Infra](202612/2026-12-04-%E5%BD%93%E4%B8%89%E5%8F%B0-mac-mini-%E8%B7%91%E8%B5%B7%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B9%8B%E5%90%8E%EF%BC%9A%E4%BB%8E%E9%83%A8%E7%BD%B2%E8%B8%A9%E5%9D%91%E7%90%86%E8%A7%A3-model-infra.md)
-- 三台 Mac mini 跑本地大模型：耗时须拆成冷启动、TTFT、TPOT 分别归因；KV Cache 有容量、位置、一致性三类失效，重启只清暂态；Model Infra 是状态系统，调度突破不了长上下文并发的硬件边界。
-- Tags: #setup
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (23 entries)
+- [2026-12](202612/monthly-index.md) (24 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
