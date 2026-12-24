@@ -1,5 +1,13 @@
 [
   {
+    "title": "We are entering the software singularity",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "date": "2026-12-24",
+    "tldr": "软件正从手写代码转向提示 AI：摩擦骤降、产出加速，瓶颈变为定义问题与组织协调。作者称，当构建软件快于规划下一步，我们已进入“软件奇点”。",
+    "summary": "202612/2026-12-24-we-are-entering-the-software-singularity.md",
+    "tags": []
+  },
+  {
     "title": "语言与存在",
     "url": "https://dreams.plus/blog/2026/0022-language-and-being",
     "date": "2026-12-23",
@@ -149,14 +157,6 @@
     "date": "2026-12-09",
     "tldr": "OpenRouter 2026 年 AI 用量爆炸，agent 贡献 79% tokens；开源权重占多数 tokens 但闭源仍拿约四分之三支出；单价大降、模型更替极快，基准排名与实际采用明显脱节。",
     "summary": "202612/2026-12-09-state-of-ai-2026.md",
-    "tags": []
-  },
-  {
-    "title": "Using Kindle Paperwhite 1st gen (5th gen) in 2026",
-    "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-    "date": "2026-12-07",
-    "tldr": "作者 20 美元购入二手初代 Kindle Paperwhite，记录越狱、安装 KOReader/KUAL/kterm 的过程与体验，认为只读书不必越狱，但折腾后仍值得。",
-    "summary": "202612/2026-12-07-using-kindle-paperwhite-1st-gen-%285th-gen%29-in-2026.md",
     "tags": []
   }
 ]
