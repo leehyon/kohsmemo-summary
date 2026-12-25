@@ -1,5 +1,8 @@
 # All Summary
 
+- (2026-12-25) [The internet didn't get worse, you just got old](202612/2026-12-25-the-internet-didn%27t-get-worse%2C-you-just-got-old.md)
+  - Summary: 互联网没有变差，只是你老了；人们怀念的多是青少年时期初次上网的新鲜感、社群归属与圈内梗。旧网络也有厌女和排他文化，小众社群如今仍在，关键在于是否愿意投入。
+
 - (2026-12-25) [The Joy of Missing Out](202612/2026-12-25-the-joy-of-missing-out.md)
   - Summary: 别再追信息流：内容越多、信噪比越低。等几周再判断是否值得读，只保留少数会暴露配置与失败经验的来源，并把信任建立在自己能廉价验证的事情上。
 

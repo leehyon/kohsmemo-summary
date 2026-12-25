@@ -5,6 +5,9 @@
 
 机器可读版本见 [latest.json](latest.json)：按收录时间倒序，日期为 UTC，`url` 是原文地址，`summary` 是仓库内摘要路径。`tldr` 为空表示该条没有简短摘要。
 
+(2026-12-25) [The internet didn't get worse, you just got old](202612/2026-12-25-the-internet-didn%27t-get-worse%2C-you-just-got-old.md)
+- 互联网没有变差，只是你老了；人们怀念的多是青少年时期初次上网的新鲜感、社群归属与圈内梗。旧网络也有厌女和排他文化，小众社群如今仍在，关键在于是否愿意投入。
+
 (2026-12-25) [The Joy of Missing Out](202612/2026-12-25-the-joy-of-missing-out.md)
 - 别再追信息流：内容越多、信噪比越低。等几周再判断是否值得读，只保留少数会暴露配置与失败经验的来源，并把信任建立在自己能廉价验证的事情上。
 
@@ -62,12 +65,9 @@
 (2026-12-10) [The Cryptographic Crisis in the Age of AI](202612/2026-12-10-the-cryptographic-crisis-in-the-age-of-ai.md)
 - AI 加速数学发现，叠加量子计算与后量子迁移压力，正把密码学推向系统性危机：攻击能力可能快过人类升级安全基础设施的速度。
 
-(2026-12-10) [Charlie Tyson: "The New Autodidacts"](202612/2026-12-10-charlie-tyson-the-new-autodidacts.md)
-- 文章从作者向俄国钢琴教师学琴的经历出发，考察终身学习市场与 MasterClass 式平台：大学危机催生自学热潮，但教育被商品化、技能化与 AI 化，真正的师生关系不可替代。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (26 entries)
+- [2026-12](202612/monthly-index.md) (27 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
