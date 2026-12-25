@@ -1,5 +1,8 @@
 # 2026-12 Monthly Index
 
+(2026-12-25) [An Ode to Header Files](2026-12-25-an-ode-to-header-files.md)
+- 头文件的技术使命已终结，但其接口 / 实现分离的工程价值仍值得现代语言继承：作者设想由编译器自动生成只含公共 API 与 ABI 的模块化文件，让 API 契约可见、可 diff、可版本化。
+
 (2026-12-25) [The internet didn't get worse, you just got old](2026-12-25-the-internet-didn%27t-get-worse%2C-you-just-got-old.md)
 - 互联网没有变差，只是你老了；人们怀念的多是青少年时期初次上网的新鲜感、社群归属与圈内梗。旧网络也有厌女和排他文化，小众社群如今仍在，关键在于是否愿意投入。
 

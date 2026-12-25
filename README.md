@@ -5,6 +5,9 @@
 
 机器可读版本见 [latest.json](latest.json)：按收录时间倒序，日期为 UTC，`url` 是原文地址，`summary` 是仓库内摘要路径。`tldr` 为空表示该条没有简短摘要。
 
+(2026-12-25) [An Ode to Header Files](202612/2026-12-25-an-ode-to-header-files.md)
+- 头文件的技术使命已终结，但其接口 / 实现分离的工程价值仍值得现代语言继承：作者设想由编译器自动生成只含公共 API 与 ABI 的模块化文件，让 API 契约可见、可 diff、可版本化。
+
 (2026-12-25) [The internet didn't get worse, you just got old](202612/2026-12-25-the-internet-didn%27t-get-worse%2C-you-just-got-old.md)
 - 互联网没有变差，只是你老了；人们怀念的多是青少年时期初次上网的新鲜感、社群归属与圈内梗。旧网络也有厌女和排他文化，小众社群如今仍在，关键在于是否愿意投入。
 
@@ -62,12 +65,9 @@
 (2026-12-10) [How to Keep 100,000 Lines of AI-Written Code from Rotting...](202612/2026-12-10-how-to-keep-100%2C000-lines-of-ai-written-code-from-rotting....md)
 - AI 写十万行代码不腐化的关键，不是更强模型或更长提示词，而是用仓库级确定性闭环防腐：精简 AGENTS.md、双层 pre-push 门禁、异步 ocr 审查、As-Built 活体 Wiki 加单测守门。
 
-(2026-12-10) [The Cryptographic Crisis in the Age of AI](202612/2026-12-10-the-cryptographic-crisis-in-the-age-of-ai.md)
-- AI 加速数学发现，叠加量子计算与后量子迁移压力，正把密码学推向系统性危机：攻击能力可能快过人类升级安全基础设施的速度。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (27 entries)
+- [2026-12](202612/monthly-index.md) (28 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
