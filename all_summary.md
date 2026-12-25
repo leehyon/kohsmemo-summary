@@ -1,5 +1,8 @@
 # All Summary
 
+- (2026-12-25) [The Joy of Missing Out](202612/2026-12-25-the-joy-of-missing-out.md)
+  - Summary: 别再追信息流：内容越多、信噪比越低。等几周再判断是否值得读，只保留少数会暴露配置与失败经验的来源，并把信任建立在自己能廉价验证的事情上。
+
 - (2026-12-24) [We are entering the software singularity](202612/2026-12-24-we-are-entering-the-software-singularity.md)
   - Summary: 软件正从手写代码转向提示 AI：摩擦骤降、产出加速，瓶颈变为定义问题与组织协调。作者称，当构建软件快于规划下一步，我们已进入“软件奇点”。
 

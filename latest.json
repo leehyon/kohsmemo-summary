@@ -1,5 +1,13 @@
 [
   {
+    "title": "The Joy of Missing Out",
+    "url": "https://luminousmen.com/post/the-joy-of-missing-out/",
+    "date": "2026-12-25",
+    "tldr": "别再追信息流：内容越多、信噪比越低。等几周再判断是否值得读，只保留少数会暴露配置与失败经验的来源，并把信任建立在自己能廉价验证的事情上。",
+    "summary": "202612/2026-12-25-the-joy-of-missing-out.md",
+    "tags": []
+  },
+  {
     "title": "We are entering the software singularity",
     "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
     "date": "2026-12-24",
@@ -149,14 +157,6 @@
     "date": "2026-12-10",
     "tldr": "文章从作者向俄国钢琴教师学琴的经历出发，考察终身学习市场与 MasterClass 式平台：大学危机催生自学热潮，但教育被商品化、技能化与 AI 化，真正的师生关系不可替代。",
     "summary": "202612/2026-12-10-charlie-tyson-the-new-autodidacts.md",
-    "tags": []
-  },
-  {
-    "title": "State of AI 2026",
-    "url": "https://openrouter.ai/state-of-ai/2026",
-    "date": "2026-12-09",
-    "tldr": "OpenRouter 2026 年 AI 用量爆炸，agent 贡献 79% tokens；开源权重占多数 tokens 但闭源仍拿约四分之三支出；单价大降、模型更替极快，基准排名与实际采用明显脱节。",
-    "summary": "202612/2026-12-09-state-of-ai-2026.md",
     "tags": []
   }
 ]

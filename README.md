@@ -5,6 +5,9 @@
 
 机器可读版本见 [latest.json](latest.json)：按收录时间倒序，日期为 UTC，`url` 是原文地址，`summary` 是仓库内摘要路径。`tldr` 为空表示该条没有简短摘要。
 
+(2026-12-25) [The Joy of Missing Out](202612/2026-12-25-the-joy-of-missing-out.md)
+- 别再追信息流：内容越多、信噪比越低。等几周再判断是否值得读，只保留少数会暴露配置与失败经验的来源，并把信任建立在自己能廉价验证的事情上。
+
 (2026-12-24) [We are entering the software singularity](202612/2026-12-24-we-are-entering-the-software-singularity.md)
 - 软件正从手写代码转向提示 AI：摩擦骤降、产出加速，瓶颈变为定义问题与组织协调。作者称，当构建软件快于规划下一步，我们已进入“软件奇点”。
 
@@ -62,12 +65,9 @@
 (2026-12-10) [Charlie Tyson: "The New Autodidacts"](202612/2026-12-10-charlie-tyson-the-new-autodidacts.md)
 - 文章从作者向俄国钢琴教师学琴的经历出发，考察终身学习市场与 MasterClass 式平台：大学危机催生自学热潮，但教育被商品化、技能化与 AI 化，真正的师生关系不可替代。
 
-(2026-12-09) [State of AI 2026](202612/2026-12-09-state-of-ai-2026.md)
-- OpenRouter 2026 年 AI 用量爆炸，agent 贡献 79% tokens；开源权重占多数 tokens 但闭源仍拿约四分之三支出；单价大降、模型更替极快，基准排名与实际采用明显脱节。
-
 ## Monthly Archive
 
-- [2026-12](202612/monthly-index.md) (25 entries)
+- [2026-12](202612/monthly-index.md) (26 entries)
 - [2026-11](202611/monthly-index.md) (13 entries)
 - [2026-10](202610/monthly-index.md) (24 entries)
 - [2026-09](202609/monthly-index.md) (10 entries)
